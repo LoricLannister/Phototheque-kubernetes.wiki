@@ -1,4 +1,4 @@
-# 🏠 1. Home
+
 
 ## Photothèque – Kubernetes Deployment Pipeline
 
