@@ -18,7 +18,7 @@ Mettre en place une infrastructure complète, automatisée et observable, démon
 * **Une application Node.js répliquée** via un `Deployment` Kubernetes pour assurer la tolérance aux pannes.
 * **Un reverse proxy (Nginx) et une couche de cache (Varnish)** pour optimiser les performances et exposer l'application via un point d'entrée unique.
 * **Un pipeline CI/CD avec GitHub Actions** assurant le test, le build et la publication automatique des images Docker.
-* **Un monitoring avec Prometheus & Grafana** pour observer la charge CPU/RAM et la santé du système en temps réel.
+* **Un monitoring avec Prometheus et Grafana** pour observer la charge CPU/RAM et la santé du système en temps réel.
 
 ---
 
@@ -36,9 +36,9 @@ A finir
 
 Ce wiki est organisé en plusieurs sections pour vous guider à travers le projet.
 
-* **2. Installation & Déploiement :** Le guide de démarrage rapide pour lancer l'infrastructure.
+* **2. Installation et Déploiement :** Le guide de démarrage rapide pour lancer l'infrastructure.
 * **3. Architecture Détaillée :** Une description du rôle de chaque composant.
 * **4. Base de Données : MongoDB Shardée :** Un focus sur la configuration de notre base de données distribuée.
 * **5. Pipeline CI/CD : GitHub Actions :** Le fonctionnement de notre chaîne d'intégration continue.
 * **6. Déploiement Automatique :** L'explication du mécanisme de mise à jour automatique.
-* **7. Monitoring : Grafana & Prometheus :** Comment observer et superviser notre application.
+* **7. Monitoring : Grafana et Prometheus :** Comment observer et superviser notre application.
